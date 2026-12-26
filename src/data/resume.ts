@@ -17,7 +17,7 @@ export const resumeData = {
       "institution": "SRM Institute of Science and Technology",
       "area": "B.Tech in Computer Science and Engineering (Computer Networking)",
       "dates": "2023 – 2027",
-      "score": "CGPA: 9.83 / 10"
+      "score": "CGPA: 9.81 / 10"
     },
     {
       "institution": "T.N.B. College, Bhagalpur",
@@ -36,7 +36,7 @@ export const resumeData = {
     {
       "company": "Autodesk",
       "role": "Network DevOps Intern",
-      "dates": "July 2026 – Present",
+      "dates": "July 2026 – December 2026",
       "location": "Bengaluru, India",
       "bullets": [
         "Working as an Intern, gaining hands-on experience with Cloud Networking, VPCs and Network configuration.",
@@ -66,10 +66,21 @@ export const resumeData = {
   ],
   "projects": [
     {
+      "title": "Concept Atlas",
+      "image": "/conceptatlas.jpeg",
+      "links": "https://ai-ml-learning-platform-phi.vercel.app/",
+      "dates": "December 2026 – Present",
+      "stack": "Next.js, React, TypeScript, Tailwind CSS, Auth.js, Google OAuth, Gemini API, SQLite, Vercel",
+      "bullets": [
+        "Concept Atlas is an interactive AI and Machine Learning learning platform covering 498 of 628 mapped concepts across separate ML and AI tracks, where every topic is taught through playable visualizations, step-by-step numeric dry runs, math, Python code, real examples, common mistakes, and interview Q&A.",
+        "Built with Google OAuth authentication, per-user progress and weak-topic tracking, 500 quiz questions, 14 layered How Things Work architecture explorers, and a content-grounded AI tutor with multi-model Gemini routing and automatic failover, deployed on Vercel with CI/CD from GitHub."
+      ]
+    },
+    {
       "title": "BatchVault",
       "image": "/batchvault.png",
       "links": "https://batch-vault.vercel.app/",
-      "dates": "September 2026 – Present",
+      "dates": "September 2026 – November 2026",
       "stack": "Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, Shadcn UI, Framer Motion, Vercel",
       "bullets": [
         "BatchVault is a privacy-first digital memory archive for college batches, allowing students and alumni to securely preserve and revisit shared photos, videos, stories, and memories within invite-only batch spaces.",
@@ -80,7 +91,7 @@ export const resumeData = {
       "title": "NetViz Studio",
       "image": "/netviz.jpeg",
       "links": "https://netviz.piyussh.dev/",
-      "dates": "July 2026 – Present",
+      "dates": "July 2026 – October 2026,
       "stack": "Next.js, Clerk Authentication, Tailwind CSS, Shadcn UI, postgreSQL, bycrypt, react-flow, zustand",
       "bullets": [
         "NetViz Studio is a browser-based network visualization platform designed to make networking concepts easier to understand through interactive simulations.",
